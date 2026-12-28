@@ -32,8 +32,31 @@ My work focuses on modernizing legacy systems, maintaining data integrity, and d
 - Database performance and data integrity
 - Legacy system modernization
 
-## Open source
+## Open Source Contributions
 
-You can find my [merged pull requests](https://github.com/search?q=is%3Apr+author%3Afrtvrl+is%3Amerged&type=pullrequests) on GitHub.
+### OpenE2EE — Android VPN
+
+Implemented TCP and UDP traffic forwarding in Kotlin for an Android VPN application.
+
+- Separated packet forwarding logic from socket I/O through dedicated interfaces.
+- Implemented concurrent connection management and resource cleanup.
+- Developed 11 JUnit unit tests and two Flutter integration test scenarios covering packet sampling and VPN lifecycle management.
+
+**Technologies:** Kotlin, Dart, Flutter, JUnit, Concurrency, Network Programming
+
+[View pull request #4](https://github.com/opene2ee-com/e2ee-app/pull/4)
+
+### OpenE2EE — Website
+
+Extended multilingual metadata handling and implemented technical SEO improvements for the project's website.
+
+- Added dynamic Open Graph and Twitter Card metadata.
+- Implemented JSON-LD structured data, canonical URLs and XML sitemap support.
+
+**Technologies:** JavaScript, HTML, XML, JSON-LD
+
+[View pull request #2](https://github.com/opene2ee-com/website/pull/2)
+
+[View all merged pull requests](https://github.com/search?q=is%3Apr+author%3Afrtvrl+is%3Amerged&type=pullrequests)
 
 [LinkedIn](https://www.linkedin.com/in/sfiratvural/)
