@@ -32,6 +32,24 @@ My work focuses on modernizing legacy systems, maintaining data integrity, and d
 - Database performance and data integrity
 - Legacy system modernization
 
+## Featured Projects
+
+### [Financial Transaction Service](https://github.com/frtvrl/financial-transaction-service)
+
+When a client loses the response to a transfer, retrying can debit the sender twice. This Spring Boot API uses an idempotency key to return the original receipt on a matching retry. It locks accounts in a consistent order and commits the balance changes, receipt and Kafka outbox entry in one PostgreSQL transaction.
+
+### [Spring Messaging Test Kit](https://github.com/frtvrl/spring-messaging-test-kit)
+
+Two integration tests may need to observe the same Kafka event. Each Java 25 probe captures partition offsets before the action under test, then waits for a matching key or predicate with a timeout. The JUnit suite runs against an embedded KRaft broker.
+
+### [Data Migration Toolkit](https://github.com/frtvrl/data-migration-toolkit)
+
+A repeated CSV import should leave unchanged records alone and catch discrepancies before commit. This Java 25 CLI stages asset records in PostgreSQL, upserts only new or changed rows, and verifies names and exact amounts against the source. Dry runs roll back the entire transaction.
+
+### [Design Patterns in Java 25](https://github.com/frtvrl/designpatterns)
+
+How can one checkout handle two banks with different message formats? In this payment simulation, an Abstract Factory pairs each bank’s request builder with its response parser. Tests show how to add a third provider without changing the checkout client.
+
 ## Open Source Contributions
 
 ### OpenE2EE — Android VPN
